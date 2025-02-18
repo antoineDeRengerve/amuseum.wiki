@@ -19,5 +19,6 @@ To be completed
 
 # Notes
 
+[Local AI models testing](./Testing-AI-models-locally)
 
 
