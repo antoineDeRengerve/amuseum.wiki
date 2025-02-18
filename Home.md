@@ -23,4 +23,5 @@ To be completed
 
 * [Local AI models testing](./Testing-AI-models-locally)
 * [Budget Analysis](./budget-analysis)
+* [Technology choices](./techno-choices)
 
