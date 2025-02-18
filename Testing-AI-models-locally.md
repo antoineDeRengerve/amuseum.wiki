@@ -37,7 +37,12 @@ Regarding the different prompts, the results were quite mitigated:
 * llama3.2 was also not too bad regarding the text generation, though slightly less than mistral-nemo.
 
  
+When testing in French the results were much poorer with obvious mistakes (words that do not exist).
+Rq: it could be possible to ask the system to fix it with a another round.
+
+Compared to the results by chatGPT 4o, even 4o mini, it was more aligned with what I would expect.
 
 
+# Conclusion
 
-# Results
+No obvious choice concerning using a local model instead of openAI API. Model 4o mini is the less expensive and it still gave interesting results.
