@@ -11,7 +11,9 @@ May become a good showcase upon completion.
 - Discover Rails 8
 - Use BEM methodology. No React or frontend framework!
 - Explore building from scratch a website with the help of AI
-- Connect project to AI somehow (usage to be specified)
+- Explore using github for project management
+- Implement End to End tests
+- Connect project to AI somehow (usage to be specified): local model or API
 
 # Scope
 
