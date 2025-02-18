@@ -21,6 +21,6 @@ To be completed
 
 # Notes
 
-[Local AI models testing](./Testing-AI-models-locally)
-[Budget Analysis](./budget-analysis)
+* [Local AI models testing](./Testing-AI-models-locally)
+* [Budget Analysis](./budget-analysis)
 
