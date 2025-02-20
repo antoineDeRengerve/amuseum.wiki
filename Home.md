@@ -16,9 +16,10 @@ May become a good showcase upon completion.
 - Implement End to End tests
 - Connect project to AI somehow (usage to be specified): local model or API
 
-# Scope
+# Specs
 
 * [Page navigation](./Page-flow)
+* [Datamodel](./Datamodel)
 
 # Notes
 
