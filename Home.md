@@ -19,7 +19,7 @@ May become a good showcase upon completion.
 # Specs
 
 * [Page navigation](./Page-flow)
-* [Datamodel](./Datamodel)
+* [Data models](./Datamodel)
 
 # Notes
 
