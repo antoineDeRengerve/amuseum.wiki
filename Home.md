@@ -26,5 +26,5 @@ May become a good showcase upon completion.
 
 * [Local AI models testing](./Testing-AI-models-locally)
 * [Budget Analysis](./budget-analysis)
-* [Technology choices](./techno-choices)
+* [Technology choices](./techno-choices) 
 
