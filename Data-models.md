@@ -4,6 +4,7 @@ direction TB
     class Room {
 	    **PK** BigInt id*
 	    String name
+            Url room_background_url
 	    *FK* bigint prev_room_id
 	    *FK* bigint next_room_id
 	    +SetNextRoom()
