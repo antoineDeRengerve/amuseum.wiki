@@ -3,6 +3,7 @@ classDiagram
 direction TB
     class Visitor {
 	    **PK** *uuid id*
+            +create_visit
             +current_visit
             +current_room
     }
