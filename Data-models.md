@@ -12,6 +12,7 @@ direction TB
 	    timestamp last_activity_at
 	    *FK* BigInt current_room_id
 	    *FK* uuid visitor_id
+            +moveToRoom(room_id)
     }
 
     class Item {
