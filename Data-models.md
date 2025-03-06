@@ -3,6 +3,8 @@ classDiagram
 direction TB
     class Visitor {
 	    **PK** *uuid id*
+            +current_visit
+            +current_room
     }
 
     class Visit {
@@ -13,6 +15,7 @@ direction TB
 	    *FK* BigInt current_room_id
 	    *FK* uuid visitor_id
             +move_to_room(room)
+            +end_visit
     }
 
     class Item {
