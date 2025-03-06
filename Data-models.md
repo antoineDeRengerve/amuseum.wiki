@@ -1,23 +1,38 @@
 ```mermaid
 classDiagram
 direction TB
-    class Room {
-	    **PK** BigInt id*
-	    String name
-            Url room_background_url
-	    *FK* bigint prev_room_id
-	    *FK* bigint next_room_id
-	    +SetNextRoom()
+    class Visitor {
+	    **PK** *uuid id*
     }
+
+    class Visit {
+	    **PK** *BigInt id*
+	    timestamp started_at
+	    timestamp ended_at
+	    timestamp last_activity_at
+	    *FK* BigInt current_room_id
+	    *FK* uuid visitor_id
+    }
+
     class Item {
 	    **PK** BigInt id
 	    String name
 	    String description
-	    Url image_url
+	    String image_url
 	    *FK* BigInt room_id
     }
 
-    Room "n" -- "1" Item
+    class Room {
+	    **PK** BigInt id*
+	    String name
+	    String room_background_url
+	    *FK* bigint prev_room_id
+	    *FK* bigint next_room_id
+	    +SetNextRoom()
+    }
 
+    Room "n" -- "1" Item
+    Visitor "1" -- "n" Visit
+    Room "1" -- "n" Visit
 
 ```
