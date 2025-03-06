@@ -12,7 +12,7 @@ direction TB
 	    timestamp last_activity_at
 	    *FK* BigInt current_room_id
 	    *FK* uuid visitor_id
-            +move_to_room(room_id)
+            +move_to_room(room)
     }
 
     class Item {
@@ -29,7 +29,7 @@ direction TB
 	    String room_background_url
 	    *FK* bigint prev_room_id
 	    *FK* bigint next_room_id
-	    +set_next_room(room_id)
+	    +set_next_room(room)
     }
 
     Room "n" -- "1" Item
