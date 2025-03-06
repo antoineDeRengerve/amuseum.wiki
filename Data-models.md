@@ -29,7 +29,7 @@ direction TB
 	    String room_background_url
 	    *FK* bigint prev_room_id
 	    *FK* bigint next_room_id
-	    +set_next_room()
+	    +set_next_room(room_id)
     }
 
     Room "n" -- "1" Item
