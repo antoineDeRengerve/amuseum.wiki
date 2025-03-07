@@ -52,5 +52,5 @@ direction TB
     Room "1" -- "n" Visit
     Room "1" -- "n" Item
     Exhibition "1" -- "n" ExhibitionsRooms
-    ExhibitionsRooms "1" -- "n" Room
+    ExhibitionsRooms "n" -- "1" Room
 ```
