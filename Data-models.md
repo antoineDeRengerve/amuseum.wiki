@@ -5,15 +5,6 @@ direction TB
 	    **PK** *uuid id*
     }
 
-    class Visit {
-	    **PK** *BigInt id*
-	    timestamp started_at
-	    timestamp ended_at
-	    timestamp last_activity_at
-	    *FK* BigInt current_room_id
-	    *FK* uuid visitor_id
-    }
-
     class Item {
 	    **PK** BigInt id
 	    String name
@@ -48,9 +39,20 @@ direction TB
 	    current_exhibition()
     }
 
-    Visitor "1" -- "n" Visit
+    class Visit {
+	    **PK** *BigInt id*
+	    timestamp started_at
+	    timestamp ended_at
+	    timestamp last_activity_at
+	    *FK* BigInt current_room_id
+	    *FK* BigInt exhibition_id
+	    *FK* uuid visitor_id
+    }
+
+    Visit "n" -- "1" Visitor
     Room "1" -- "n" Visit
     Room "1" -- "n" Item
     Exhibition "1" -- "n" ExhibitionsRooms
     ExhibitionsRooms "n" -- "1" Room
+    Exhibition "1" -- "n" Visit
 ```
