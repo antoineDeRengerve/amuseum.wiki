@@ -34,7 +34,7 @@ direction TB
 	    +get_first_room()
     }
 
-    class Application {
+    class ApplicationController {
 	    current_visitor()
 	    current_exhibition()
     }
