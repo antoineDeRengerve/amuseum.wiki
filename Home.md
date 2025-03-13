@@ -21,6 +21,7 @@ May become a good showcase upon completion.
 * [Page navigation](./Page-flow)
 * [Data models](./Data-models)
 * [LowFi mockups](./lowfi-mockups)
+* [Visitor sessions management](./visitor-sessions)
 
 # Notes
 
